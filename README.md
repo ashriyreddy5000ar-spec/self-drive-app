@@ -2,6 +2,9 @@
 
 Self Drive is a renamed fork of [Jiwa](https://github.com/AryaBandhu/jiwa). This fork is a work in progress and has not yet been tested.
 
+New local commands: `insert date`, `insert time`, and `insert date and time` type a local timestamp into the active field. No API key is needed. Dates use YYYY-MM-DD and times use 24-hour HH:mm.
+Other AI features require a provider and may have usage costs.
+
 The original Jiwa README follows. Its download links install Jiwa, not Self Drive. The wake phrase remains "Hey Jiwa".
 
 <div align="center">
