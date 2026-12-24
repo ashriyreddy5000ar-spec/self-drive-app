@@ -1,6 +1,6 @@
 {
   "name": "jiwa",
-  "productName": "Jiwa",
+  "productName": "Self Drive",
   "version": "0.9.5",
   "private": true,
   "description": "Voice assistant for Windows and macOS in Hindi, English and Hinglish",
@@ -14,7 +14,7 @@
     "pretest": "node scripts/reference-data.js",
     "precheck": "node scripts/reference-data.js",
     "test": "node --test",
-    "pack": "electron-builder --dir --config.appId=app.jiwa.desktop.dev --publish never",
+    "pack": "electron-builder --dir --config.appId=app.selfdrive.desktop.dev --publish never",
     "dist": "electron-builder --publish never",
     "servers": "node scripts/whisper.js && node scripts/llama.js",
     "whisper": "node scripts/whisper.js",
@@ -40,7 +40,7 @@
     "costs": "node scripts/costs.js"
   },
   "build": {
-    "appId": "app.jiwa.desktop",
+    "appId": "app.selfdrive.desktop",
     "files": [
       "app/**",
       "assets/**",
@@ -49,8 +49,8 @@
     "npmRebuild": false,
     "publish": {
       "provider": "github",
-      "owner": "AryaBandhu",
-      "repo": "jiwa",
+      "owner": "ashlyreddy5000ar-spec",
+      "repo": "self-drive-app",
       "releaseType": "release"
     },
     "mac": {
@@ -116,7 +116,7 @@
         "assets/icon.png"
       ]
     },
-    "artifactName": "Jiwa-${version}-${os}-${arch}.${ext}",
+    "artifactName": "Self-Drive-${version}-${os}-${arch}.${ext}",
     "extraResources": [
       "LICENSE"
     ],
@@ -128,11 +128,11 @@
       "oneClick": true,
       "perMachine": false,
       "packElevateHelper": false,
-      "artifactName": "Jiwa-${version}-win-${arch}-Setup.exe",
-      "shortcutName": "Jiwa",
-      "uninstallDisplayName": "Jiwa"
+      "artifactName": "Self-Drive-${version}-win-${arch}-Setup.exe",
+      "shortcutName": "Self Drive",
+      "uninstallDisplayName": "Self Drive"
     },
-    "productName": "Jiwa"
+    "productName": "Self Drive"
   },
   "devDependencies": {
     "@electron/asar": "4.3.4",

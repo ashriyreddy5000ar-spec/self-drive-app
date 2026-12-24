@@ -1,3 +1,9 @@
+# Self Drive
+
+Self Drive is a renamed fork of [Jiwa](https://github.com/AryaBandhu/jiwa). This fork is a work in progress and has not yet been tested.
+
+The original Jiwa README follows. Its download links install Jiwa, not Self Drive. The wake phrase remains "Hey Jiwa".
+
 <div align="center">
 
 <h1><img src="assets/icon.svg" width="46" align="middle" alt="" /> Jiwa</h1>
