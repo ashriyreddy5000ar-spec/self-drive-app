@@ -234,6 +234,8 @@ function windowsLaunch(text) {
   return text;
 }
 function local(input, language, platform = process.platform) {
+  const stamp = require("./self-drive-stamp").stampCommand(input);
+  if (stamp) return stamp;
   input = require("./jiwa-commands").translateCommand(input, platform);
   const typed = /^type ([\s\S]+)$/i.exec(input.trimStart());
   if (typed && typed[1].trim()) return { action: "type", text: typed[1] };
