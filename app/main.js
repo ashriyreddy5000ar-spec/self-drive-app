@@ -132,7 +132,7 @@ const ownNames = () =>
   [
     process.execPath && path.basename(process.execPath),
     app.getName?.(),
-    "app.jiwa.desktop",
+    "app.selfdrive.desktop",
   ].filter(Boolean);
 let openWindows;
 const desktop = () =>
@@ -1357,7 +1357,7 @@ function stop(message = "") {
     haptic();
   }
   visibility?.restore();
-  presence?.setToolTip("Jiwa");
+  presence?.setToolTip("Self Drive");
   globalShortcut.unregister("Escape");
   ui("reset");
   if (message) problem(message);
